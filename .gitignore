@@ -1,0 +1,12 @@
+# Visual Studio faltu files
+.vs/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.vsidx
+
+# React faltu files
+Frontend/node_modules/
+Frontend/dist/
+.env

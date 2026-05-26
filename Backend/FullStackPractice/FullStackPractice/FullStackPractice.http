@@ -1,0 +1,6 @@
+@FullStackPractice_HostAddress = http://localhost:5128
+
+GET {{FullStackPractice_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
